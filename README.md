@@ -19,6 +19,7 @@ Extract `my_doc_viewer-0.1.15.zip` into the ownCloud `apps/` directory so that
 `apps/my_doc_viewer/appinfo/info.xml` exists. Then enable it with:
 
 ```bash
+chown -R www-data:www-data ../apps/my_doc_viewer/
 sudo -u www-data php occ app:enable my_doc_viewer
 ```
 
