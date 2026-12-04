@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<info>
+  <id>my_doc_viewer</id>
+  <namespace>MyDocViewer</namespace>
+  <name>My Doc Viewer</name>
+  <version>0.1.15</version>
+  <description>Veilige browserviewer voor DOC, DOCX, ODT, EPUB, CBR, CBZ, TXT, DIZ, INFO, NFO en Markdown-bestanden, met paginanavigatie en afbeeldingen.</description>
+  <licence>GPL-3.0</licence>
+  <author>Peter v. Voorn, assisted by AI</author>
+  <requirements>
+    <minversion>10.15.0</minversion>
+  </requirements>
+</info>

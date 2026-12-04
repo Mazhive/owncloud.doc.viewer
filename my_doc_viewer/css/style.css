@@ -1,0 +1,42 @@
+/* My Doc Viewer - basis styling */
+#viewer-container {
+    font-family: Arial, sans-serif;
+    max-width: 100%;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+#loading-status {
+    text-align: center;
+    padding: 50px;
+    color: #666;
+}
+
+#content-area {
+    padding: 20px;
+    line-height: 1.6;
+    color: #333;
+}
+
+#error-status {
+    text-align: center;
+    padding: 50px;
+    color: #d00;
+    display: none;
+}
+
+/* Breadcrumbs / navigation */
+.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #085;
+    text-decoration: underline;
+}
+.pdf-frame {
+    display: block;
+    width: 100%;
+    height: calc(100vh - 70px);
+    min-height: 600px;
+    border: 0;
+    background: #fff;
+}

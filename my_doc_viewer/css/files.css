@@ -1,0 +1,99 @@
+#my-doc-viewer-overlay {
+    position: fixed;
+    z-index: 10000;
+    inset: 0;
+}
+
+.my-doc-viewer-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .55);
+}
+
+.my-doc-viewer-panel {
+    position: absolute;
+    top: 5vh;
+    left: 8vw;
+    right: 8vw;
+    bottom: 5vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, .4);
+}
+
+.my-doc-viewer-header {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 14px 0 20px;
+    color: #222;
+    background: #f7f7f7;
+    border-bottom: 1px solid #ddd;
+}
+
+.my-doc-viewer-title {
+    flex: 1;
+    overflow: hidden;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.my-doc-viewer-close {
+    width: 36px;
+    height: 36px;
+    border: 0;
+    background: transparent;
+    color: #555;
+    font-size: 30px;
+    line-height: 30px;
+    cursor: pointer;
+}
+
+.my-doc-viewer-text {
+    flex: 1;
+    margin: 0;
+    padding: 24px;
+    overflow: auto;
+    color: #222;
+    background: #fff;
+    font: 14px/1.55 monospace;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.my-doc-viewer-pdf-panel {
+    top: 3vh;
+    left: 4vw;
+    right: 4vw;
+    bottom: 3vh;
+}
+
+.my-doc-viewer-pdf {
+    flex: 1;
+    width: 100%;
+    min-height: 0;
+    border: 0;
+    background: #333;
+}
+
+.my-doc-viewer-cbr-panel { top: 3vh; left: 5vw; right: 5vw; bottom: 3vh; }
+.my-doc-viewer-page-count { margin-right: 18px; color: #666; }
+.my-doc-viewer-cbr-toolbar { position: absolute; top: 55px; left: 0; right: 0; z-index: 2; display: flex; justify-content: space-between; pointer-events: none; }
+.my-doc-viewer-cbr-toolbar button { pointer-events: auto; margin: 0 12px; width: 42px; height: 50px; border: 0; border-radius: 3px; background: rgba(0,0,0,.55); color: #fff; font-size: 34px; cursor: pointer; }
+.my-doc-viewer-cbr-page { flex: 1; overflow: auto; display: flex; justify-content: center; align-items: flex-start; padding: 12px; background: #222; }
+.my-doc-viewer-cbr-page img { max-width: 100%; height: auto; box-shadow: 0 1px 8px #000; }
+.my-doc-viewer-epub-panel { top: 3vh; left: 8vw; right: 8vw; bottom: 3vh; }
+.my-doc-viewer-epub-content { flex: 1; min-height: 0; overflow: auto; margin: 0; padding: 40px 8%; color: #222; background: #fff; font: 16px/1.65 Georgia, serif; }
+.my-doc-viewer-epub-content img { max-width: 100%; height: auto; }
+.my-doc-viewer-epub-content p { margin: .45em 0; }
+.my-doc-viewer-epub-content h1, .my-doc-viewer-epub-content h2, .my-doc-viewer-epub-content h3 { margin: .8em 0 .4em; }
+.my-doc-viewer-epub-toolbar { position: absolute; top: 55px; left: 0; right: 0; z-index: 2; display: flex; justify-content: space-between; pointer-events: none; }
+.my-doc-viewer-epub-toolbar button { pointer-events: auto; margin: 0 12px; width: 42px; height: 50px; border: 0; border-radius: 3px; background: rgba(0,0,0,.55); color: #fff; font-size: 34px; cursor: pointer; }
+
+@media (max-width: 700px) {
+    .my-doc-viewer-panel { top: 0; left: 0; right: 0; bottom: 0; border-radius: 0; }
+}
