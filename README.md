@@ -2,6 +2,10 @@
 
 Browser viewer app for ownCloud.
 
+## ownCloud compatibility
+
+Tested with **ownCloud Server 10.16.8**. The app declares ownCloud **10.15.0** as its minimum version.
+
 ## Features
 
 - DOC, DOCX and ODT through LibreOffice conversion
